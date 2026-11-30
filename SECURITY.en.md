@@ -58,8 +58,14 @@ IdleXP does not yet have a paid digital signature, and each system reacts to tha
 ## What protects the people who use it
 
 - The four accounts are isolated from one another, and the logins exist only on your computer.
-- The app has no server, no sign-up and no telemetry. See the [privacy notice](PRIVACY.md).
-- The economy mode connection only reads. The program cannot send any game action.
+- The app has no server, no sign-up and no telemetry. See the [privacy notice](PRIVACY.md), which
+  also says what Twitch receives when you turn on the HunteraTV in eco mode.
+- The economy mode connection only reads. The program cannot send any game action. The one message
+  besides the connection ones is the signal that Huntera's official live is playing: authorized by
+  Huntera, the same one the game sends, and only while the app's own Twitch player is really
+  playing.
+- The Twitch player runs apart from the four accounts, in a memory-only session, with no browser
+  permission at all, and it only navigates inside Twitch's own player.
 - An update is installed only if the downloaded file's checksum (SHA-512) matches the one published
   here; if it does not match, the app opens on the version you already have.
 - On Windows the installer never asks for administrator; on Linux the AppImage does not either.

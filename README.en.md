@@ -117,8 +117,15 @@ numbers on your PC will be different; the ratio is what counts.</sub>
   party ordered from highest damage to lowest, with each member's **DPS**, healing and spend.
 - **Alerts you even with the app out of sight.** When an account in economy mode needs you — the
   hunt stopped, the character died, or stamina, a prey or an imbuement is running out — a system
-  notification arrives, the icon flashes and a sound plays. On the bell in the sidebar you choose
-  what alerts you, how far ahead and how.
+  notification arrives, the icon flashes and a sound plays. In Settings, the gear in the sidebar,
+  you choose what alerts you, how far ahead and how.
+- **The HunteraTV bonus, in economy mode too.** Huntera gives a stamina bonus while its official
+  live plays in the game, and economy mode, which closes the game, used to lose that bonus. Turn on
+  "HunteraTV in eco mode" in the HunteraTV window, its button in the menu, and the app plays the
+  live hidden, muted and at the lowest quality, with the Twitch you linked in Huntera, and the
+  accounts in economy mode keep the bonus. The same window shows which accounts have the bonus,
+  and "Watch now" shows the live in a floating window.
+  It costs about 140 MB of internet per hour — the rest is in the [privacy notice](PRIVACY.md).
 - **Automatic economy.** In the 1-to-3-screen layouts, accounts that stay off screen enter economy
   mode on their own after 2 minutes.
 - **Four accounts, four saved logins.** Each account has its own space: one cannot see another, and
@@ -215,10 +222,15 @@ IdleXP does not yet have a **paid digital signature**, and each system reacts to
 - **It does not keep your password unless you ask.** You sign in on Huntera's own page, inside the
   app, just as you would in a browser, and the password goes to Huntera. After you sign in, the app asks
   whether to save the login: only with your yes is it kept, encrypted, and it never leaves your computer.
-- **It does not send anything to us.** There is no IdleXP server, no sign-up, no telemetry and no
-  advertising. The app talks only to Huntera and to this repository, to check for a new version.
+- **It does not send anything to us.** There is no IdleXP server, no sign-up, and no telemetry or
+  advertising of IdleXP's own. The app talks to Huntera and to this repository, to check for a new
+  version — and, only if you turn on the HunteraTV in eco mode, to Twitch's own player, which
+  runs Twitch's scripts, as in any browser. The [privacy notice](PRIVACY.md) says what Twitch
+  receives.
 - **It does not play for you.** Economy mode only **reads** what happens to the character. IdleXP
-  cannot send any game action: that part does not exist in the program.
+  cannot send any game action: that part does not exist in the program. The one message it sends
+  the game besides the connection ones is the signal that the official live is playing — the same
+  one the game sends, authorized by Huntera, and only while the live is really playing.
 - **It does not touch your logins when removed.** They stay in a folder of yours, and reinstalling
   gives all four accounts back, signed in.
 - **It does not install an update without checking it.** Updates come only from this repository, and

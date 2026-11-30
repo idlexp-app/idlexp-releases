@@ -59,8 +59,13 @@ O IdleXP ainda não tem assinatura digital paga, e cada sistema reage a isso de 
 ## O que protege quem usa
 
 - As quatro contas ficam isoladas umas das outras, e os logins só existem no seu computador.
-- O app não tem servidor, cadastro nem telemetria. Veja a [nota de privacidade](PRIVACIDADE.md).
-- A conexão do modo economia só lê. O programa não sabe enviar nenhuma ação de jogo.
+- O app não tem servidor, cadastro nem telemetria. Veja a [nota de privacidade](PRIVACIDADE.md),
+  que diz também o que a Twitch recebe quando você liga a HunteraTV no modo eco.
+- A conexão do modo economia só lê. O programa não sabe enviar nenhuma ação de jogo. A única
+  mensagem além das de conexão é o aviso de que a live oficial do Huntera está tocando: autorizado
+  pelo Huntera, o mesmo que o jogo manda, e só com o player da Twitch do app tocando de verdade.
+- O player da Twitch roda isolado das quatro contas, numa sessão só em memória, sem nenhuma
+  permissão do navegador, e só navega dentro do player da própria Twitch.
 - A atualização só instala o arquivo cujo código de conferência (SHA-512) bate com o publicado
   aqui; se não bater, o app abre na versão que você já tem.
 - No Windows, o instalador não pede administrador; no Linux, o AppImage também não. Remover o app

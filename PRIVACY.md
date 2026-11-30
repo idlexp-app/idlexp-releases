@@ -2,14 +2,16 @@
 
 # IdleXP privacy notice
 
-Last updated: 02/11/2026.
+Last updated: 30/11/2026.
 
 **IdleXP has no server, no account and sends nothing to us.** Everything it keeps
-stays on your computer, and the only thing it talks to is Huntera itself — the
-same site you would open in your browser.
+stays on your computer, and what it reaches out to is Huntera itself — the same
+site you would open in your browser. The exception is your choice: with the
+HunteraTV in economy mode turned on, it also opens Twitch's own player, and
+that has a section of its own further down.
 
-There is no sign-up, no IdleXP login, no telemetry, no analytics, no advertising
-and no tracker. There is no database on our side with you in it, because there is
+IdleXP has no sign-up, no login of its own, no telemetry, no analytics, no
+advertising and no tracker. There is no database on our side with you in it, because there is
 no server of ours at all.
 
 ## What the app keeps, and where
@@ -27,8 +29,8 @@ Inside it:
 
 | Folder or file | What it is |
 | --- | --- |
-| `Partitions/idlexp-account-{1..4}` | The four game logins — cookies and storage that **Huntera's own site** writes. IdleXP does not read those credentials: it only keeps the four apart, so that one account cannot see another |
-| `settings.json` | Your screen preferences, and nothing else: the zoom, how many screens, the arrangement (grid or main), which accounts are in economy mode and whether the name-hiding eye is on |
+| `Partitions/idlexp-account-{1..4}` | The four game logins — cookies and storage that **Huntera's own site** writes. IdleXP does not read your Huntera login: it only keeps the four apart, so that one account cannot see another. The one thing it looks for there is whether the account holds a Twitch login, for the HunteraTV in economy mode (see its section) |
+| `settings.json` | Your preferences, and nothing else: the zoom, how many screens, the arrangement (grid or main), which accounts are in economy mode, whether the name-hiding eye is on, whether the HunteraTV in economy mode is on (`twitchEco`: not asked yet, yes or no) and where you left the live's window (`twitchJanela`: position and size) |
 | `logins.json` | Only exists if you choose to save a login: each account's e-mail and password, encrypted by your system's vault |
 | `grimorium.json` | The Grimoire's records, **per character, under the character's name**: a copy of the game's hunt catalogue, the vocation, the records, the sums of your sessions (time, experience, earnings, spending, kills per monster and the date of the last one), the total kills of each monster in the bestiary, the last character seen on each of the four accounts, and the hunts you told the Bestiary to ignore (one list for every character). It stays on your computer only and never leaves it |
 | `grimorium-copias/` | Backup copies of `grimorium.json`, with the same contents: the one from before each update (the three newest stay), and the one of a file the app could not read, kept instead of deleted. They stay on your computer only and never leave it |
@@ -67,6 +69,8 @@ come back to fill in that account's login page. Without your yes, nothing is kep
   character in economy mode, and the images the panel and the Grimoire show.
 - **Whatever login provider Huntera itself uses**, if the game sends you to an
   external service to sign in. The game picks that service, not us.
+- **Twitch, only if you turn on the live in economy mode** or click "Watch now"
+  in the HunteraTV window. See the next section.
 - **GitHub, to ask whether a new version exists.** This happens every time the app
   opens, and only then. That request carries what any download carries — the IP
   address of your connection and which version was asked for — and, when there is
@@ -75,8 +79,9 @@ come back to fill in that account's login page. Without your yes, nothing is kep
   reaches us, and the app sends along no information about you, your computer or
   your accounts — not even a number identifying your installation.
 
-No other address. The app fetches no font, icon, script or advertising from
-anywhere: the entire interface is packaged inside the executable.
+No other address. The app's interface fetches no font, icon, script or
+advertising from anywhere: all of it is packaged inside the executable. What runs
+inside Twitch's player is Twitch's, and it is described below.
 
 **There is one thing the app asks YOUR browser to open, and only on your click:**
 the support window has a button that hands `ko-fi.com/idlexp` to the system
@@ -84,6 +89,53 @@ browser, and stops there. IdleXP does not talk to Ko-fi and sends it nothing —
 from that point on the conversation is between you and Ko-fi, under its own
 terms. The address is written on screen before the click, and without the click
 nothing happens.
+
+## HunteraTV in economy mode
+
+Huntera gives a stamina bonus while its official live plays inside the game.
+Economy mode closes the game page, and the bonus used to go with it. That is why
+the **HunteraTV** window (the HunteraTV button in the menu, with the Twitch
+glyph) has the switch **HunteraTV in eco mode**. The app asks once, when the
+first account enters economy mode. Off, none of this happens — unless you click
+"Watch now" in that same window, which shows the same player.
+
+On, and with at least one account in economy mode, the app plays Twitch's own
+player, on Huntera's official channel, in a hidden window, muted and at the
+lowest quality. While the video is really playing, the accounts in economy mode
+tell Huntera so, once a minute — the same signal the game sends when the live
+plays inside it. It is the only message the app sends to the game besides the
+ones that keep it connected. It is not a game action, and Huntera authorized it.
+
+**The player watches with your Twitch account.** To link Twitch to the game, you
+signed in to it inside Huntera, and that login stayed in the IdleXP account where
+you did it. The app looks, in the four accounts, for whether a Twitch login
+exists and which user it belongs to — every 15 seconds, even with the switch
+off, so the HunteraTV window knows whether it can open the live; that check stays
+on your computer — and copies the login of one of them into the player. The copy lives in memory only, in a session apart from the four
+accounts, and is gone when the app closes: the player writes nothing of Twitch's
+to disk. With no Twitch login in any account, nothing plays.
+
+**What Twitch receives** while the player is open is what it would receive from
+you watching the live in a browser, signed in:
+
+- the IP address of your connection;
+- the embedded browser's identification, which carries IdleXP's name and
+  version;
+- your Twitch login (the cookies copied above);
+- whatever Twitch's own scripts measure inside its player, including audience
+  measurement and advertising. They are Twitch's, they run only inside that
+  window, and the app does not pick them.
+
+None of it goes through us. No value of that login goes to `diagnostico.log`, to
+a page of the app or out of your computer, except to Twitch itself. What Twitch
+does with what it receives is between you and Twitch, under its own terms.
+
+**How much internet it uses:** about 4 MB when the player opens, and then about
+0.3 Mbit/s — about 140 MB per hour, for as long as an account is in economy mode.
+Measured on 29/11/2026.
+
+**To turn it off:** HunteraTV (the button in the menu) › HunteraTV in eco mode. The hidden player
+closes right away.
 
 ## About `diagnostico.log`
 
@@ -133,7 +185,8 @@ next time around the app downloads the whole file.
 
 We carry out no processing of your personal data, because nothing leaves your
 computer in our direction. What Huntera collects while you play is between you
-and Huntera, and their privacy policy applies. (LGPD is Brazil's general data
+and Huntera, and their privacy policy applies. With HunteraTV on, the same
+goes for Twitch and its policy. (LGPD is Brazil's general data
 protection law, the statute IdleXP is written to comply with.)
 
 IdleXP is not affiliated with Huntera — see the [license](LICENSE.en.txt).

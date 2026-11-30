@@ -2,13 +2,15 @@
 
 # Nota de privacidade do IdleXP
 
-Última atualização: 02/11/2026.
+Última atualização: 30/11/2026.
 
 **O IdleXP não tem servidor, não tem conta e não envia nada para nós.** Tudo o
-que ele guarda fica no seu computador, e a única coisa com que ele conversa é o
-próprio Huntera — o mesmo site que você abriria no navegador.
+que ele guarda fica no seu computador, e quem ele procura é o próprio Huntera — o
+mesmo site que você abriria no navegador. A exceção é escolha sua: com a live da
+Twitch no modo eco ligada, ele também abre o player da própria Twitch, e isso tem
+uma seção só para ele, mais abaixo.
 
-Não existe cadastro, login no IdleXP, telemetria, analytics, anúncio nem
+O IdleXP não tem cadastro, login próprio, telemetria, analytics, anúncio nem
 rastreador. Não existe do nosso lado nenhum banco de dados com você dentro,
 porque não existe nenhum servidor nosso.
 
@@ -27,8 +29,8 @@ Dentro dela:
 
 | Pasta ou arquivo | O que é |
 | --- | --- |
-| `Partitions/idlexp-account-{1..4}` | Os quatro logins do jogo — cookies e armazenamento que **o próprio site do Huntera** grava. O IdleXP não lê essas credenciais: ele só mantém as quatro separadas, para que uma conta não enxergue a outra |
-| `settings.json` | Suas preferências de tela, e só isso: o zoom, quantas telas, o arranjo (grade ou principal), quais contas estão em economia e se o olho dos nomes está ligado |
+| `Partitions/idlexp-account-{1..4}` | Os quatro logins do jogo — cookies e armazenamento que **o próprio site do Huntera** grava. O IdleXP não lê o seu login do Huntera: ele só mantém os quatro separados, para que uma conta não enxergue a outra. A única coisa que ele olha ali é se a conta tem um login da Twitch, para a live no modo eco (veja a seção dela) |
+| `settings.json` | Suas preferências, e só isso: o zoom, quantas telas, o arranjo (grade ou principal), quais contas estão em economia, se o olho dos nomes está ligado, se a HunteraTV no modo eco está ligada (`twitchEco`: ainda não perguntado, sim ou não) e onde você deixou a janela da live (`twitchJanela`: posição e tamanho) |
 | `logins.json` | Só existe se você escolher salvar um login: e-mail e senha de cada conta, cifrados pelo cofre do sistema |
 | `grimorium.json` | Os registros do Grimório, **por personagem, com o nome dele**: a cópia do catálogo de caçadas do jogo, a vocação, os recordes e a soma das suas sessões (tempo, experiência, ganhos, gastos, abates por monstro e a data da última), os abates totais de cada monstro no bestiário, o último personagem visto em cada uma das quatro contas, e as caçadas que você mandou o Bestiário ignorar (uma lista só, para todos os personagens). Fica só no seu computador e nunca sai dele |
 | `grimorium-copias/` | Cópias de segurança do `grimorium.json`, com o mesmo conteúdo dele: a de antes de cada atualização (ficam as três mais novas), e a de um arquivo que o app não conseguiu ler, guardada em vez de apagada. Ficam só no seu computador e nunca saem dele |
@@ -67,6 +69,8 @@ nada é guardado.
   o personagem em modo economia, e as imagens que o painel e o Grimório mostram.
 - **O provedor de login que o próprio Huntera usar**, se o jogo mandar você a
   um serviço externo para entrar. Quem escolhe esse serviço é o jogo, não nós.
+- **A Twitch, só se você ligar a live no modo eco** ou clicar em "Assistir
+  agora" na janela da HunteraTV. Veja a seção seguinte.
 - **O GitHub, para perguntar se existe versão nova.** Acontece toda vez que o
   app abre, e só nessa hora. Esse pedido carrega o que qualquer download
   carrega — o endereço IP do seu acesso e qual versão foi pedida — e, quando há
@@ -75,14 +79,63 @@ nada é guardado.
   disso chega até nós, e o app não manda junto nenhuma informação sua, do seu
   PC ou das suas contas — nem um número que identifique a sua instalação.
 
-Nenhum outro endereço. O app não busca fonte, ícone, script nem propaganda de
-lugar nenhum: a interface inteira é empacotada dentro do executável.
+Nenhum outro endereço. A interface do app não busca fonte, ícone, script nem
+propaganda de lugar nenhum: ela inteira é empacotada dentro do executável. O que
+roda dentro do player da Twitch é da Twitch, e está descrito abaixo.
 
 **Há uma coisa que o app pede ao SEU navegador para abrir, e só no seu clique:**
 a janela de apoio tem um botão que entrega `ko-fi.com/idlexp` ao navegador do
 sistema, e para aí. O IdleXP não conversa com o Ko-fi e não manda nada para ele —
 dali em diante quem está na conversa é você e o Ko-fi, nos termos dele. O
 endereço fica escrito na tela antes do clique, e sem o clique nada acontece.
+
+## A HunteraTV no modo eco
+
+O Huntera dá um bônus de stamina enquanto a live oficial dele toca dentro do
+jogo. O modo economia fecha a página do jogo, e o bônus ia embora junto. Para
+isso existe, na janela da **HunteraTV** (o botão da HunteraTV no menu, com o
+desenho da Twitch), o interruptor **HunteraTV no modo eco**. O app pergunta uma
+vez, quando a primeira conta entra em economia. Desligado, nada disso acontece —
+a não ser que você clique em "Assistir agora" nessa mesma janela, que mostra o
+mesmo player.
+
+Ligado, e com pelo menos uma conta em economia, o app toca o player da própria
+Twitch, no canal oficial do Huntera, numa janela escondida, sem som e na menor
+qualidade. Enquanto o vídeo está tocando de verdade, as contas em economia
+avisam o Huntera disso, uma vez por minuto — o mesmo aviso que o jogo manda
+quando a live toca nele. É a única mensagem que o app manda ao jogo além das que
+servem para se conectar. Não é uma jogada, e o Huntera autorizou.
+
+**O player assiste com a sua conta da Twitch.** Para vincular a Twitch ao jogo,
+você entrou nela dentro do Huntera, e esse login ficou guardado na conta do
+IdleXP onde você fez isso. O app olha, nas quatro contas, se existe um login da
+Twitch e de qual usuário ele é — a cada 15 segundos, mesmo com o interruptor
+desligado, para a janela da HunteraTV saber se pode abrir a live; essa olhada fica
+no seu computador — e copia o login de uma delas para o player. A
+cópia fica só na memória, numa sessão separada das quatro contas, e some quando
+o app fecha: o player não grava nada da Twitch no disco. Sem login da Twitch em
+nenhuma conta, nada toca.
+
+**O que a Twitch recebe** enquanto o player está aberto é o que ela receberia de
+você assistindo à live no navegador, logado:
+
+- o endereço IP da sua conexão;
+- a identificação do navegador embutido, que traz o nome e a versão do IdleXP;
+- o seu login da Twitch (os cookies copiados acima);
+- o que os scripts da própria Twitch medem dentro do player dela, inclusive os
+  de medição de audiência e de anúncio. Eles são da Twitch, rodam só dentro
+  daquela janela, e o app não os escolhe.
+
+Nada disso passa por nós. Nenhum valor desse login vai para o `diagnostico.log`,
+para uma página do app ou para fora do seu computador, a não ser para a própria
+Twitch. O que a Twitch faz com o que recebe é entre você e ela, nos termos dela.
+
+**Quanto de internet gasta:** uns 4 MB quando o player abre, e depois cerca de
+0,3 Mbit/s — uns 140 MB por hora, enquanto houver conta em economia. Medido em
+29/11/2026.
+
+**Para desligar:** HunteraTV (o botão no menu) › HunteraTV no modo eco. O player escondido
+fecha na hora.
 
 ## Sobre o `diagnostico.log`
 
@@ -131,7 +184,8 @@ arquivo `IdleXP.AppImage`. A pasta da atualização, onde existir, pode ser apag
 
 Não fazemos tratamento de dados pessoais seus, porque nada sai do seu
 computador em direção a nós. O que o Huntera coleta enquanto você joga é
-assunto entre você e o Huntera, e vale a política de privacidade deles.
+assunto entre você e o Huntera, e vale a política de privacidade deles. Com a
+HunteraTV ligada, o mesmo vale para a Twitch e a política dela.
 
 O IdleXP não é afiliado ao Huntera — veja a [licença](LICENSE).
 

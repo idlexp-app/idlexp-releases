@@ -117,8 +117,15 @@ do seu PC vão ser outros; a proporção é o que conta.</sub>
   ordenada do maior dano para o menor, com **DPS**, cura e gasto de cada membro.
 - **Avisa mesmo com o app fora da tela.** Quando uma conta em modo economia pede atenção — a caçada
   parou, o personagem morreu, ou a stamina, uma prey ou um imbuement está acabando —, chega uma
-  notificação do sistema, o ícone pisca e toca um som. No sino da barra você escolhe o que avisa,
-  com quanto tempo de antecedência e de que jeito.
+  notificação do sistema, o ícone pisca e toca um som. Nos Ajustes, a engrenagem da barra, você
+  escolhe o que avisa, com quanto tempo de antecedência e de que jeito.
+- **O bônus da HunteraTV, também no modo economia.** O Huntera dá bônus de stamina enquanto a
+  live oficial dele toca no jogo, e o modo economia, que fecha o jogo, perdia esse bônus. Ligue
+  "HunteraTV no modo eco" na janela da HunteraTV, o botão dela no menu, e o app toca a live
+  escondida, sem som e na menor qualidade, com a Twitch que você vinculou no Huntera, e as contas
+  em economia mantêm o bônus. Na mesma janela você vê em quais contas o bônus está valendo, e
+  "Assistir agora" mostra a live numa janela flutuante.
+  Custa uns 140 MB de internet por hora — o resto está na [nota de privacidade](PRIVACIDADE.md).
 - **Economia automática.** Nos layouts de 1 a 3 telas, as contas que ficam fora da tela entram em
   economia sozinhas depois de 2 minutos.
 - **Quatro contas, quatro logins salvos.** Cada conta tem o seu próprio espaço: uma não enxerga a
@@ -214,10 +221,15 @@ O IdleXP ainda não tem **assinatura digital paga**, e cada sistema reage a isso
 - **Não guarda a sua senha sem você pedir.** Você entra na página do próprio Huntera, dentro do app,
   como faria no navegador, e a senha vai para o Huntera. Depois de entrar, o app pergunta se quer
   salvar o login: só com o seu sim ele fica guardado, cifrado, e nunca sai do seu computador.
-- **Não manda nada para nós.** Não existe servidor do IdleXP, cadastro, telemetria nem anúncio. O
-  app só conversa com o Huntera e com este repositório, para saber se há versão nova.
+- **Não manda nada para nós.** Não existe servidor do IdleXP, cadastro, telemetria nem anúncio do
+  IdleXP. O app conversa com o Huntera e com este repositório, para saber se há versão nova — e,
+  só se você ligar a HunteraTV no modo eco, com o player da própria Twitch, que roda os
+  scripts dela, como em qualquer navegador. A [nota de privacidade](PRIVACIDADE.md) diz o que a
+  Twitch recebe.
 - **Não joga por você.** O modo economia só **lê** o que acontece com o personagem. O IdleXP não
-  sabe mandar nenhuma ação de jogo: essa parte não existe no programa.
+  sabe mandar nenhuma ação de jogo: essa parte não existe no programa. A única mensagem que ele
+  manda ao jogo além das de conexão é o aviso de que a live oficial está tocando — o mesmo que o
+  jogo manda, autorizado pelo Huntera, e só com a live tocando de verdade.
 - **Não mexe nos seus logins ao ser removido.** Eles ficam numa pasta sua, e reinstalar devolve as
   quatro contas logadas.
 - **Não instala atualização sem conferir.** Ela só vem deste repositório, e só é aplicada se o
