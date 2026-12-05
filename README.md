@@ -77,6 +77,16 @@ ordem mais eficiente, para o próximo nível ou para o próximo bônus de dano.
   <sub>O Grimório, aba Bestiário. Imagem ilustrativa, com dados de exemplo.</sub>
 </p>
 
+Rodando um Roteiro de Hunts do jogo, a vista **Meu roteiro** acompanha a volta: quanto dura cada
+parada, em qual a party está agora e quando cada monstro fecha, no tempo dentro da caçada e no
+tempo com o roteiro rodando.
+
+<p align="center">
+  <img src="imagens/roteiro.png" alt="A vista Meu roteiro do Bestiário: o anel com as paradas do roteiro e o tempo de cada volta, a parada de agora em destaque, e a tabela dos monstros com o progresso, o tempo na caçada e o tempo no roteiro">
+  <br>
+  <sub>O Grimório, aba Bestiário, vista Meu roteiro. Imagem ilustrativa, com dados de exemplo.</sub>
+</p>
+
 ## Por que o IdleXP
 
 Jogar com vários personagens no navegador é abrir várias abas, relogar toda hora e ver o
@@ -112,7 +122,8 @@ do seu PC vão ser outros; a proporção é o que conta.</sub>
   quais dão mais **XP/h** e mais **Profit/h**, com um mapa comparando as melhores, o loot de cada uma e
   busca pelo nome da caçada ou do monstro. No **Bestiário**, veja seus abates por monstro, quanto falta
   para fechar cada um, quais caçadas rendem mais bestiário por hora de stamina e um roteiro na ordem
-  mais eficiente. Os números vêm do próprio jogo, e tudo fica no seu computador.
+  mais eficiente; com um Roteiro de Hunts do jogo rodando, a vista **Meu roteiro** mostra o tempo de
+  cada parada e quando cada monstro fecha nesse ritmo. Os números vêm do próprio jogo, e tudo fica no seu computador.
 - **A party na barra lateral.** Com pelo menos uma conta em modo economia, a barra mostra a party
   ordenada do maior dano para o menor, com **DPS**, cura e gasto de cada membro.
 - **Avisa mesmo com o app fora da tela.** Quando uma conta em modo economia pede atenção — a caçada

@@ -77,6 +77,16 @@ in the most efficient order, for the next level or for the next damage bonus.
   <sub>The Grimoire, Bestiary tab. Illustrative image, with sample data.</sub>
 </p>
 
+While you run one of the game's Hunt Routes, the **My route** view follows the lap: how long each
+stop takes, which one the party is in now and when each monster is done, in time inside the hunt
+and in time with the route running.
+
+<p align="center">
+  <img src="imagens/roteiro.en.png" alt="The Bestiary's My route view: the ring with the route's stops and the time of each lap, the current stop highlighted, and the table of monsters with their progress, the time in the hunt and the time in the route">
+  <br>
+  <sub>The Grimoire, Bestiary tab, My route view. Illustrative image, with sample data.</sub>
+</p>
+
 ## Why IdleXP
 
 Playing several characters in the browser means opening several tabs, signing in over and over,
@@ -112,7 +122,8 @@ numbers on your PC will be different; the ratio is what counts.</sub>
   hunts give the most **XP/h** and the most **Profit/h**, with a map comparing the best ones, the loot of
   each hunt and a search by hunt or monster name. In the **Bestiary**, see your kills per monster, how
   long until each one is done, which hunts give the most bestiary per hour of stamina, and a route in
-  the most efficient order. The numbers come from the game itself, and everything stays on your computer.
+  the most efficient order; with one of the game's Hunt Routes running, the **My route** view shows
+  the time of each stop and when each monster is done at that pace. The numbers come from the game itself, and everything stays on your computer.
 - **Your party in the sidebar.** With at least one account in economy mode, the sidebar shows the
   party ordered from highest damage to lowest, with each member's **DPS**, healing and spend.
 - **Alerts you even with the app out of sight.** When an account in economy mode needs you — the
