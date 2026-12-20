@@ -69,7 +69,8 @@ de uma vez.
 
 Na aba **Bestiário**, o Grimório cruza os seus abates com a velocidade de cada caçada e diz quais
 rendem mais bestiário por hora de stamina, quanto falta para fechar cada monstro e um roteiro na
-ordem mais eficiente, para o próximo nível ou para o próximo bônus de dano.
+ordem mais eficiente, para o próximo nível, para o próximo bônus de dano ou para o bônus de Boss Loot
+do nível 5.
 
 <p align="center">
   <img src="imagens/bestiario.png" alt="O Bestiário do Grimório: as caçadas que mais rendem bestiário por hora, os monstros mais rápidos de fechar, a ficha da caçada selecionada com o progresso de cada monstro e o roteiro mais eficiente">

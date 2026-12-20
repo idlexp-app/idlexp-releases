@@ -69,7 +69,8 @@ at a glance.
 
 On the **Bestiary** tab, the Grimoire crosses your kills with each hunt's speed and tells you which
 hunts give the most bestiary per hour of stamina, how long until each monster is done, and a route
-in the most efficient order, for the next level or for the next damage bonus.
+in the most efficient order, for the next level, for the next damage bonus or for the level 5 Boss
+Loot bonus.
 
 <p align="center">
   <img src="imagens/bestiario.en.png" alt="The Grimoire's Bestiary: the hunts that give the most bestiary per hour, the fastest monsters to close, the sheet of the selected hunt with each monster's progress, and the most efficient route">
