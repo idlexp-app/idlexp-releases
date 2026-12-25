@@ -83,5 +83,10 @@
     "IdleXP-Setup.exe": 251,
     "IdleXP.dmg": 1,
     "IdleXP.AppImage": 10
+  },
+  "v0.15.0": {
+    "IdleXP-Setup.exe": 292,
+    "IdleXP.dmg": 3,
+    "IdleXP.AppImage": 10
   }
 }
